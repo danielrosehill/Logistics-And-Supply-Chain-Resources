@@ -15,6 +15,8 @@ See [SCOPE.md](SCOPE.md) for what belongs here and what belongs in a sibling rep
 - [Platforms & Operating Systems](#platforms--operating-systems)
 - [Warehouse Management](#warehouse-management)
 - [Optimisation & Load Planning](#optimisation--load-planning)
+- [Standards & Specifications](#standards--specifications)
+- [Reference Data & APIs](#reference-data--apis)
 - [Curated Lists](#curated-lists)
 - [GitHub Topic Pages](#github-topic-pages)
 - [Entry Format](#entry-format)
@@ -70,6 +72,42 @@ Improving warehouse productivity using order batching — worked Python implemen
 
 ---
 
+## Standards & Specifications
+
+The published rule itself is the payload — data models, ontologies and message formats to conform to rather than software to run.
+
+### ONE Record
+
+Documentation and specs for IATA's ONE Record air-cargo standard — a linked-data model and API for shipment records, published as an ontology.
+
+![Stars](https://img.shields.io/github/stars/IATA-Cargo/ONE-Record?style=flat) ![Last commit](https://img.shields.io/github/last-commit/IATA-Cargo/ONE-Record?style=flat)
+
+[IATA-Cargo/ONE-Record](https://github.com/IATA-Cargo/ONE-Record)
+
+---
+
+## Reference Data & APIs
+
+Coded lists and lookup services. Fetch these rather than re-typing them.
+
+### ISO-Container-Codes
+
+Coded list of ISO 6346 shipping container size and type codes, as used in international trade and electronic shipping messages. Packaged as a Data Package; also on [DataHub](https://datahub.io/core/iso-container-codes).
+
+![Stars](https://img.shields.io/github/stars/datasets/ISO-Container-Codes?style=flat) ![Last commit](https://img.shields.io/github/last-commit/datasets/ISO-Container-Codes?style=flat)
+
+[datasets/ISO-Container-Codes](https://github.com/datasets/ISO-Container-Codes)
+
+### BIC BoxTech
+
+API docs for BoxTech, the BIC global container database — tare weight, size/type and maximum stacking capacity per container. Repo is documentation only; the data lives behind the API at [docs.bic-boxtech.org](https://docs.bic-boxtech.org).
+
+![Stars](https://img.shields.io/github/stars/bic-org/Boxtech?style=flat) ![Last commit](https://img.shields.io/github/last-commit/bic-org/Boxtech?style=flat)
+
+[bic-org/Boxtech](https://github.com/bic-org/Boxtech)
+
+---
+
 ## Curated Lists
 
 Other people's indexes. Useful as a source of new entries for this one.
@@ -90,10 +128,11 @@ Live discovery surfaces rather than projects. Sorting a topic by *recently updat
 
 | Topic | Covers |
 |---|---|
-| [`logistics`](https://github.com/topics/logistics) | Broadest of the four — transport, fleet, freight, warehousing |
+| [`logistics`](https://github.com/topics/logistics) | Broadest of the set — transport, fleet, freight, warehousing |
 | [`supply-chain`](https://github.com/topics/supply-chain) | Also catches software-supply-chain security repos; filter accordingly |
 | [`supply-chain-management`](https://github.com/topics/supply-chain-management) | Cleaner than `supply-chain` for the physical-goods sense |
 | [`procurement`](https://github.com/topics/procurement) | Sourcing, tendering, purchasing, e-procurement platforms |
+| [`palletizing`](https://github.com/topics/palletizing) | Narrow and high-signal — pallet/container packing solvers, and robot palletizing cells. Feeds [Optimisation & Load Planning](#optimisation--load-planning) |
 
 ---
 

@@ -22,9 +22,11 @@ Use this skill whenever the user pastes a list of GitHub repo URLs (with or with
    - `Platforms & Operating Systems` — full-stack systems meant to run an operation
    - `Warehouse Management` — WMS, material flow, stock control
    - `Optimisation & Load Planning` — palletizing, container loading, picking routes, batching, forecasting
+   - `Standards & Specifications` — data models, ontologies, message formats; the spec is the payload
+   - `Reference Data & APIs` — coded lists, reference datasets, lookup APIs, docs-only repos for an external API
    - `Curated Lists` — other people's indexes
    - `GitHub Topic Pages` — discovery surfaces (table, not entry blocks)
-   If a repo doesn't fit cleanly, **add a new top-level section** before `Curated Lists`, which stays second-to-last ahead of `GitHub Topic Pages`. Candidate sections likely to be needed: `Procurement & Sourcing`, `Transport & Last Mile`, `Freight & Customs`, `Datasets`, `MCP Servers`. Use `### Subsection` only at 3+ entries; otherwise keep flat.
+   If a repo doesn't fit cleanly, **add a new top-level section** before `Curated Lists`, which stays second-to-last ahead of `GitHub Topic Pages`. Candidate sections likely to be needed: `Procurement & Sourcing`, `Transport & Last Mile`, `Freight & Customs`, `MCP Servers`. Use `### Subsection` only at 3+ entries; otherwise keep flat.
 5. **Fetch a one-line description.** Prefer the repo's GitHub description (`gh repo view OWNER/REPO --json description,pushedAt -q .`). Fall back to the user's note, then to a line based on the repo name. Keep it to one sentence. If `pushedAt` is more than ~18 months old, say so in the description ("no longer actively maintained — last touched YYYY-MM").
 6. **Insert** each new entry at the end of its section using the standard format below.
 7. **Update the `Snapshot:` line** near the top of the README to today's date (YYYY-MM-DD), both dates.

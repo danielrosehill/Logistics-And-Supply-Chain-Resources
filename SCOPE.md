@@ -9,6 +9,8 @@ This index lists **other people's** open-source work on the movement, storage an
 - Procurement and e-procurement software, tendering and sourcing tools
 - Inventory and stock-control software general enough to be reused
 - Libraries and datasets for supply-chain analytics
+- Published standards, data models and ontologies (ISO 6346, IATA ONE Record) where the spec itself is the thing being looked up
+- Coded lists, reference datasets and lookup APIs (container codes, container databases), including docs-only repos for an external API
 - Curated lists maintained by others, kept as a feed of candidates for this index
 - GitHub topic pages and other live discovery surfaces
 - MCP servers that expose any of the above to an agent
@@ -27,4 +29,5 @@ This index lists **other people's** open-source work on the movement, storage an
 - **Fleet and last-mile delivery.** In scope when framed as logistics operations (Fleetbase). A generic GPS-tracking or mapping library is not — it is infrastructure that happens to be used by logistics software.
 - **ERP suites.** Listed only when the warehouse or procurement module is the reason to look at them, with the entry description saying so.
 - **Tutorial repos.** Worked examples like `samirsaci/picking-route` are in scope — the method is the payload even though the code is demo-scale. Say so in the description so nobody mistakes it for a production library.
+- **Docs-only repos.** In scope when the documented API or spec is the resource (`bic-org/Boxtech`, `IATA-Cargo/ONE-Record`). Say in the description that there is no code, so nobody clones it expecting a client library.
 - **Abandoned projects.** Kept, with the staleness noted in the entry. The `Last commit` badge makes it visible anyway, and a dead-but-documented approach is still worth finding.
