@@ -88,6 +88,11 @@ Documentation and specs for IATA's ONE Record air-cargo standard — a linked-da
 
 ## Reference Data & APIs
 
+### IncoDesk MCP
+Deterministic MCP server and desktop workbench for Incoterms 2020 landed-cost modeling, US MPF/HMF calculations, and container LFD demurrage tracking.
+![Stars](https://img.shields.io/github/stars/yinghang815-create/incodesk-mcp?style=flat) ![Last commit](https://img.shields.io/github/last-commit/yinghang815-create/incodesk-mcp?style=flat)
+[yinghang815-create/incodesk-mcp](https://github.com/yinghang815-create/incodesk-mcp)
+
 Coded lists and lookup services. Fetch these rather than re-typing them.
 
 ### ISO-Container-Codes
