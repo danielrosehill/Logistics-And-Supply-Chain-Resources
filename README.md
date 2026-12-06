@@ -2,7 +2,7 @@
 
 A curated index of open-source projects, curated lists, and discovery entry points for **logistics, supply chain, warehousing and procurement**.
 
-**Snapshot:** 2026-07-30 (updated 2026-07-30)
+**Snapshot:** 2026-07-30 (updated 2026-12-06)
 
 > Each entry uses dynamic badges for ⭐ star count and last-updated date — the values refresh automatically when GitHub state changes.
 
@@ -105,6 +105,14 @@ API docs for BoxTech, the BIC global container database — tare weight, size/ty
 ![Stars](https://img.shields.io/github/stars/bic-org/Boxtech?style=flat) ![Last commit](https://img.shields.io/github/last-commit/bic-org/Boxtech?style=flat)
 
 [bic-org/Boxtech](https://github.com/bic-org/Boxtech)
+
+### TruckerFetch API examples
+
+Node.js and Python examples for querying source-dated U.S. motor carrier records and handling signed webhooks, with [public API documentation](https://truckerfetch.com/docs) and Pro access required for production requests.
+
+![Stars](https://img.shields.io/github/stars/truckerfetch/truckerfetch-api-examples?style=flat) ![Last commit](https://img.shields.io/github/last-commit/truckerfetch/truckerfetch-api-examples?style=flat)
+
+[truckerfetch/truckerfetch-api-examples](https://github.com/truckerfetch/truckerfetch-api-examples)
 
 ---
 
